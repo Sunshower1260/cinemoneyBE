@@ -83,7 +83,7 @@ public class Wallet {
     }
 
     private void validateWalletPositiveAmount(BigDecimal amount) {
-        if (amount != null && amount.compareTo(BigDecimal.ZERO) <= 0) {
+        if (amount == null || amount.compareTo(BigDecimal.ZERO) <= 0) {
             throw new InvalidAmountException("Số tiền giao dịch không hợp lệ");
         }
     }
